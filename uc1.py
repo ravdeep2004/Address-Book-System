@@ -20,4 +20,15 @@ ravdeep = Contact(
     "ravdeep2004@gmail.com"
 )
 
-print(ravdeep.zip)
+def display(self):
+        """Display contact information"""
+        print(f"\nContact Details:")
+        print(f"Name: {self.first_name} {self.last_name}")
+        print(f"Address: {self.address}")
+        print(f"City: {self.city}")
+        print(f"State: {self.state}")
+        print(f"Zip: {self.zip}")
+        print(f"Phone: {self.number}")
+        print(f"Email: {self.email}")
+
+display(ravdeep)
